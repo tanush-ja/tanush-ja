@@ -20,6 +20,6 @@ Robotics · AI and computer vision · Autonomous systems · Embedded systems · 
 
 ## Connect
 
-- [LinkedIn](https://linkedin.com/in/tanush-jaydeep-096687269)
+- [LinkedIn](https://linkedin.com/in/tanush-jaydeep)
 
 I'm interested in internship opportunities in robotics, AI, autonomous systems, simulation, and R&D.

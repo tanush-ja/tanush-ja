@@ -2,12 +2,13 @@
 
 I'm a final-year B.Tech student in **Artificial Intelligence & Robotics** at K. J. Somaiya School of Engineering, with a diploma in Automation & Robotics. I enjoy building practical systems across robotics, computer vision, embedded development, and simulation.
 
-## What I'm working on
+## Selected projects
 
-- A Raspberry Pi thermal monitoring and alert system for search-and-rescue applications
-- VR haptic gloves with finger tracking and tactile/force feedback
-- Robot navigation and embedded connectivity using path-planning approaches
-- Computer vision concepts for crop irrigation advisory
+- **Search-and-rescue thermal drone / edge vision:** Developing a Raspberry Pi monitoring and alert pipeline using OpenCV, Flask, and motion detection.
+- **VR haptic gloves:** Developed a glove concept with finger tracking and tactile/force feedback for VR training and simulation.
+- **Autonomous IoT robot navigation:** Explored A* and BFS path planning with proposed ESP32/Raspberry Pi connectivity and MQTT dashboard integration.
+- **Sugarcane irrigation advisory:** Studied crop-image-based irrigation support and CNN versus MLP approaches for identifying water-stressed crops.
+- **Engineering simulation:** Used ANSYS for vehicle airflow and material analysis, and FlexSim to study a manufacturing kitting workflow.
 
 ## Tools and technologies
 
